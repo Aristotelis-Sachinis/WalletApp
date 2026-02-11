@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(test:*)",
+      "Bash(find:*)",
+      "Bash(while read:*)",
+      "Bash(do sed -i 's/WalletApp/WalletApp/g' \"$f\")",
+      "Bash(done)",
+      "Bash(if [ -f \"NoviCode.API/NoviCode.API.csproj.user\" ])",
+      "Bash(then mv \"NoviCode.API/NoviCode.API.csproj.user\" \"NoviCode.API/WalletApp.API.csproj.user\")",
+      "Bash(else echo \"No csproj.user found\")",
+      "Bash(fi)",
+      "Bash(cmd.exe /c \"rename Novibet\\\\NoviCode WalletApp\")",
+      "Bash(powershell.exe -Command \"Rename-Item -Path ''C:\\\\Users\\\\Aristotelis\\\\Desktop\\\\Novibet\\\\NoviCode'' -NewName ''WalletApp'' -Force\")",
+      "Bash(powershell.exe -Command \"robocopy ''C:\\\\Users\\\\Aristotelis\\\\Desktop\\\\Novibet\\\\NoviCode'' ''C:\\\\Users\\\\Aristotelis\\\\Desktop\\\\Novibet\\\\WalletApp'' /E /MOVE /R:1 /W:1\")",
+      "Bash(echo:*)"
+    ]
+  }
+}

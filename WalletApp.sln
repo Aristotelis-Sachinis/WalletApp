@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WalletApp.Gateway", "WalletApp.Gateway\WalletApp.Gateway.csproj", "{A5E0652C-D1AF-42D7-954F-BB2B2734BF58}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WalletApp.Domain", "WalletApp.Domain\WalletApp.Domain.csproj", "{FC3B703A-BB9C-44FC-B06C-D3EBA3BD6A44}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WalletApp.Infrastructure", "WalletApp.Infrastructure\WalletApp.Infrastructure.csproj", "{97E7E100-10BF-43F9-B0E7-37037AC56254}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WalletApp.API", "WalletApp.API\WalletApp.API.csproj", "{F2AF9904-2E01-4497-9F0F-16AB65F7762D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WalletApp.Tests", "WalletApp.Tests\WalletApp.Tests.csproj", "{62174AA8-CA5C-4E04-AAB2-7A36733DD383}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A5E0652C-D1AF-42D7-954F-BB2B2734BF58}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5E0652C-D1AF-42D7-954F-BB2B2734BF58}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5E0652C-D1AF-42D7-954F-BB2B2734BF58}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5E0652C-D1AF-42D7-954F-BB2B2734BF58}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FC3B703A-BB9C-44FC-B06C-D3EBA3BD6A44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC3B703A-BB9C-44FC-B06C-D3EBA3BD6A44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC3B703A-BB9C-44FC-B06C-D3EBA3BD6A44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC3B703A-BB9C-44FC-B06C-D3EBA3BD6A44}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97E7E100-10BF-43F9-B0E7-37037AC56254}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97E7E100-10BF-43F9-B0E7-37037AC56254}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97E7E100-10BF-43F9-B0E7-37037AC56254}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97E7E100-10BF-43F9-B0E7-37037AC56254}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F2AF9904-2E01-4497-9F0F-16AB65F7762D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2AF9904-2E01-4497-9F0F-16AB65F7762D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2AF9904-2E01-4497-9F0F-16AB65F7762D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2AF9904-2E01-4497-9F0F-16AB65F7762D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62174AA8-CA5C-4E04-AAB2-7A36733DD383}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62174AA8-CA5C-4E04-AAB2-7A36733DD383}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62174AA8-CA5C-4E04-AAB2-7A36733DD383}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62174AA8-CA5C-4E04-AAB2-7A36733DD383}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0C277433-81E4-4644-A28B-03BB3A25EEBB}
+	EndGlobalSection
+EndGlobal
